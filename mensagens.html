@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Mensagens</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<div class="header">
+  <div onclick="voltar()">←</div>
+  <div>Mensagem do dia</div>
+</div>
+
+<div class="content" id="mensagem"></div>
+
+<script src="js/messages.js"></script>
+
+<script>
+document.getElementById("mensagem").innerText = pegarMensagem();
+</script>
+
+</body>
+</html>

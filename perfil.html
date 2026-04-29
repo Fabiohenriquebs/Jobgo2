@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Perfil</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body style="display:none;text-align:center;">
+
+<header class="header">
+  <span>👤 Perfil</span>
+</header>
+
+<div class="container">
+
+  <img id="foto" src="https://via.placeholder.com/120"
+       style="width:120px;height:120px;border-radius:50%;"><br><br>
+
+  <input type="text" id="linkFoto" placeholder="Cole o link da imagem (Imgur)"><br><br>
+
+  <button onclick="salvarFoto()">Salvar Foto</button>
+
+  <p style="margin-top:15px;font-size:13px;opacity:0.7;">
+    Use o Imgur para enviar sua foto
+  </p>
+
+</div>
+
+<script type="module" src="perfil.js"></script>
+
+<script type="module">
+import { auth } from "./firebase.js";
+import { onAuthStateChanged } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
+
+onAuthStateChanged(auth, (user) => {
+  if (!user) {
+    window.location.href = "index.html";
+  } else {
+    document.body.style.display = "block";
+    carregarFoto();
+  }
+});
+</script>
+
+</body>
+</html>

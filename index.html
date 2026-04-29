@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>JobGo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="login">
+
+<div class="login-box">
+
+  <img src="assets/cadastro.png" class="logo">
+
+  <h1>Bem-vindo ao JobGo</h1>
+  <p>Escolha como deseja entrar</p>
+
+  <button class="btn cliente" onclick="entrar('cliente')">
+    👤 Sou Cliente
+  </button>
+
+  <button class="btn profissional" onclick="entrar('profissional')">
+    🛠️ Sou Profissional
+  </button>
+
+</div>
+
+<script>
+function entrar(tipo){
+  localStorage.setItem("tipo", tipo);
+  window.location.href = "home.html";
+}
+</script>
+
+</body>
+</html>

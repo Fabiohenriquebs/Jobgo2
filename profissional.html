@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Profissional - Jobgo</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body style="display:none;">
+
+<!-- HEADER -->
+<header class="header">
+  <span>🚀 Jobgo</span>
+  <button onclick="toggleMenu()">☰</button>
+</header>
+
+<!-- MENU -->
+<div id="menu" class="menu">
+  <h3>Menu</h3>
+  <button onclick="window.location.href='perfil.html'">Perfil</button>
+  <button onclick="window.location.href='config.html'">Configurações</button>
+  <button onclick="logout()">Sair</button>
+</div>
+
+<!-- CONTEÚDO -->
+<div class="container">
+  <h2>Serviços Disponíveis</h2>
+  <div id="listaServicos"></div>
+
+  <h2 style="margin-top:20px;">Meus Serviços</h2>
+  <div id="meusServicos"></div>
+</div>
+
+<!-- SCRIPTS -->
+<script type="module" src="menu.js"></script>
+<script type="module" src="app-profissional.js"></script>
+
+</body>
+</html>
